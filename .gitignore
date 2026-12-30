@@ -1,0 +1,17 @@
+# Dependencies (matches backend/ and frontend/)
+node_modules/
+
+# Secrets
+.env
+.env.*
+
+# Runtime output
+logs/
+test_data/
+
+# Frontend build output
+dist/
+build/
+
+# OS
+.DS_Store
